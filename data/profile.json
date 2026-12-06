@@ -2,10 +2,10 @@
   "name": "Soyeon Kim",
   "academicRole": "Ph.D. Candidate",
   "affiliation": "Kim Jaechul Graduate School of Artificial Intelligence, KAIST",
-  "currentIndustryRole": "Principal Researcher, AI Research Center, INEEJI Co. Ltd.",
+  "currentIndustryRole": "Team Lead, LLM Foundation Team, AI Research Center, INEEJI Co. Ltd.",
   "location": "Seongnam, Republic of Korea",
   "email": "soyeon.k@kaist.ac.kr",
-  "bio": "I am a Ph.D. candidate at KAIST, advised by Jaesik Choi, and a Principal Researcher at INEEJI. My research focuses on explainable and trustworthy AI for weather and environmental systems, including feature attribution, concept-based explanations, meteorological AI agents, and multimodal evaluation.",
+  "bio": "I am a Ph.D. candidate at KAIST, advised by Jaesik Choi, and I lead the LLM Foundation Team at INEEJI's AI Research Center. My research focuses on explainable and trustworthy AI for weather and environmental systems, including feature attribution, concept-based explanations, meteorological AI agents, and multimodal evaluation.",
   "profileLinks": [
     {
       "label": "GitHub",
@@ -58,8 +58,10 @@
     {
       "organization": "INEEJI Co. Ltd., AI Research Center",
       "location": "Seongnam, Republic of Korea",
-      "role": "Principal Researcher",
-      "dates": "Dec. 2025 - Present",
+      "role": "Team Lead, LLM Foundation Team",
+      "dates": "Nov. 18, 2026 - Present",
+      "previousRole": "Principal Researcher",
+      "previousDates": "Dec. 2025 - Nov. 17, 2026",
       "details": [
         "Led end-to-end meteorological AI projects spanning proposal development, forecasting support systems, weather-domain agents, a benchmark for evaluating multimodal LLMs in Korean meteorology, VLM fine-tuning, expert-informed evaluation design, and GPU resource acquisition through funded support programs.",
         "Concurrent with Ph.D. studies since Dec. 2025."

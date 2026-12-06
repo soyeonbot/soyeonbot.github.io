@@ -9,7 +9,7 @@ The English website presents research in explainable AI, weather intelligence, a
 - `data/profile.json`: publications, resource links, education, experience, and profile links.
 - `app/page.tsx`: introductory text, research areas, selected honors, and section layout.
 - `app/globals.css`: responsive layout, colors, and typography.
-- `public/Soyeon_Kim_CV.pdf`: public CV with the personal phone number removed.
+- `public/Soyeon_Kim_CV_20261206.pdf`: public CV with the personal phone number removed.
 - `public/og.png`: social sharing card.
 - `app/layout.tsx`: page title, description, canonical URL, and social metadata.
 

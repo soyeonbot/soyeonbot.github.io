@@ -131,7 +131,7 @@ export default function Home() {
           <a href="#about">About</a>
           <a href="#research">Research</a>
           <a href="#experience">Experience</a>
-          <a className="nav-cv" href="/Soyeon_Kim_CV.pdf">
+          <a className="nav-cv" href="/Soyeon_Kim_CV_20261206.pdf">
             CV <ArrowUpRight size={13} />
           </a>
         </nav>
@@ -148,8 +148,8 @@ export default function Home() {
                 I am a Ph.D. candidate in the Kim Jaechul Graduate School of
                 Artificial Intelligence at{' '}
                 <a href="https://gsai.kaist.ac.kr/">KAIST</a>, advised by{' '}
-                <a href="https://sailab.kaist.ac.kr/">Prof. Jaesik Choi</a>, and
-                a Principal Researcher at INEEJI.
+                <a href="https://sailab.kaist.ac.kr/">Prof. Jaesik Choi</a>. I lead
+                the LLM Foundation Team at INEEJI’s AI Research Center.
               </p>
               <p>
                 My research connects{' '}
@@ -190,7 +190,7 @@ export default function Home() {
             <p className="location">
               <MapPin size={14} /> Seongnam, South Korea
             </p>
-            <a className="cv-download" href="/Soyeon_Kim_CV.pdf" download>
+            <a className="cv-download" href="/Soyeon_Kim_CV_20261206.pdf" download>
               Download CV <ArrowDown size={14} />
             </a>
           </aside>
@@ -246,6 +246,11 @@ export default function Home() {
                   <p className="dates">{item.dates.replaceAll(' - ', ' – ')}</p>
                   <h4>{item.role}</h4>
                   <p className="institution">{item.organization}</p>
+                  {item.previousRole && (
+                    <p className="timeline-detail">
+                      {item.previousRole} | {item.previousDates}
+                    </p>
+                  )}
                   <p className="timeline-detail">
                     {i === 0
                       ? 'Meteorological AI, weather agents, multimodal evaluation, and forecasting support systems.'
@@ -310,7 +315,7 @@ export default function Home() {
               <p>
                 IEEE Transactions on Neural Networks and Learning Systems (2020)
               </p>
-              <a className="text-link" href="/Soyeon_Kim_CV.pdf">
+              <a className="text-link" href="/Soyeon_Kim_CV_20261206.pdf">
                 Full CV, including presentations <ArrowUpRight size={13} />
               </a>
             </div>
@@ -319,7 +324,7 @@ export default function Home() {
       </main>
       <footer>
         <span>© 2026 Soyeon Kim</span>
-        <span>Last updated September 2026</span>
+        <span>Last updated December 2026</span>
         <a href="#about">Back to top ↑</a>
       </footer>
     </>
